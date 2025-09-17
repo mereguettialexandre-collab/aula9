@@ -1,0 +1,72 @@
+/* Fundo da página */
+body {
+    background-color: #B0E0E6; /* Azul pastel */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 2%;
+}
+
+/* Container da tabela */
+.container {
+    background-color: #d4f1f4; /* Fundo azul da tabela */
+    padding: 2%;
+    max-width: 90%;
+    margin: auto;
+    border-radius: 0.5em;
+}
+
+/* Título */
+h1 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* Wrapper para rolagem horizontal */
+.table-wrapper {
+    overflow-x: auto; /* permite scroll horizontal no celular */
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+thead th {
+    text-align: center;
+    font-size: 1rem;
+    text-transform: uppercase;
+    border: 1px solid #ddd;
+    padding: 0.5em;
+    background-color: #f0f0f0;
+}
+
+/* Linhas do corpo */
+tbody tr {
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+}
+
+/* Células do corpo */
+tbody td {
+    text-align: center;
+    padding: 0.5em;
+}
+
+/* Hover */
+tbody tr:hover {
+    background-color: #b2ebf2;
+}
+
+/* Responsividade */
+@media screen and (max-width: 768px) {
+    table {
+        min-width: 600px; /* força scroll horizontal */
+    }
+}
